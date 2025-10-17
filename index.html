@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love.exe - Bağışla Versiyası 💜</title>
+  <style>
+    body {
+      background-color: #0d001a;
+      color: #d4a5ff;
+      font-family: 'Courier New', monospace;
+      text-align: center;
+      padding-top: 150px;
+    }
+    button {
+      background-color: #b366ff;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 18px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    button:hover {
+      background-color: #d580ff;
+      transform: scale(1.05);
+    }
+    #message {
+      margin-top: 30px;
+      font-size: 20px;
+      opacity: 0;
+      transition: opacity 1s ease;
+    }
+    .fade-in {
+      opacity: 1 !important;
+    }
+    .heart {
+      position: fixed;
+      color: #ff66cc;
+      font-size: 20px;
+      animation: float 4s ease-in infinite;
+    }
+    @keyframes float {
+      0% {transform: translateY(0) scale(1);}
+      100% {transform: translateY(-300px) scale(0);}
+    }
+  </style>
+</head>
+<body>
+  <h1>💻 NƏZRİNİMMƏƏ</h1>
+  <p>saaa qurvan olaramm aazz😍</p>
+  <button id="startButton">Bas bura (türkün məsəli)</button>
+  <p id="message"></p>
+
+  <script>
+    const button = document.getElementById('startButton');
+    const message = document.getElementById('message');
+
+    button.addEventListener('click', () => {
+      button.style.display = 'none';
+      message.classList.add('fade-in');
+      message.textContent = "Bir az döz dana, yüklənir... 💾";
+
+      // loading dots
+      let dots = 0;
+      const loading = setInterval(() => {
+        dots = (dots + 1) % 4;
+        message.textContent = "Bir az döz dana, yüklənir" + ".".repeat(dots) + " 💾";
+      }, 500);
+
+      setTimeout(() => {
+        clearInterval(loading);
+        message.textContent = "ÜZR İSDİRƏMMM ÜRƏYİMM 🙃";
+        createHearts()
+      }, 3000);
+    });
+
+    function createHearts() {
+      for (let i = 0; i < 15; i++) {
+        const heart = document.createElement('div');
+        heart.classList.add('heart');
+        heart.textContent = '💜';
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.animationDuration = (3 + Math.random() * 2) + 's';
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 5000);
+      }
+    }
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love.exe - Bağışla Versiyası 💜</title>
+  <style>
+    body {
+      background-color: #0d001a;
+      color: #d4a5ff;
+      font-family: 'Courier New', monospace;
+      text-align: center;
+      padding-top: 150px;
+    }
+    button {
+      background-color: #b366ff;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 18px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    button:hover {
+      background-color: #d580ff;
+      transform: scale(1.05);
+    }
+    #message {
+      margin-top: 30px;
+      font-size: 20px;
+      opacity: 0;
+      transition: opacity 1s ease;
+    }
+    .fade-in {
+      opacity: 1 !important;
+    }
+    .heart {
+      position: fixed;
+      color: #ff66cc;<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BİRDƏNƏMMMƏƏƏƏ 💜</title>
+  <style>
+    body {
+      background-color: #0d001a;
+      color: #ffccff;
+      font-family: 'Courier New', monospace;
+      text-align: center;
+      padding-top: 150px;
+    }
+    button {
+      background-color: #b366ff;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 18px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      margin: 10px;
+    }
+    button:hover {
+      background-color: #d580ff;
+      transform: scale(1.05);
+    }
+    #message {
+      margin-top: 30px;
+      font-size: 20px;
+      opacity: 0;
+      transition: opacity 1s ease;
+    }
+    .fade-in {
+      opacity: 1 !important;
+    }
+    .heart {
+      position: fixed;
+      color: #ff66cc;
+      font-size: 20px;
+      animation: float 4s ease-in infinite;
+    }
+    @keyframes float {
+      0% {transform: translateY(0) scale(1);}
+      100% {transform: translateY(-300px) scale(0);}
+    }<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BİRDƏNƏMMMƏƏƏƏ 💜</title>
+  <style>
+    body {
+      background-color: #0d001a;
+      color: #ffccff;
+      font-family: 'Courier New', monospace;
+      text-align: center;
+      padding-top: 120px;
+      overflow-x: hidden;
+    }
+    button {
+      background-color: #b366ff;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      margin: 8px;
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    button:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(179,102,255,0.18); }
+
+    #message {
+      margin-top: 24px;
+      font-size: 20px;
+      opacity: 0;
+      transition: opacity .6s ease;
+    }
+    .fade-in { opacity: 1 !important; }
+
+    .heart {
+      position: fixed;
+      color: #ff66cc;
+      font-size: 20px;
+      animation: float 4s ease-in infinite;
+      pointer-events: none;
+    }
+    @keyframes float {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-300px) scale(0); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <h1>💻 BİRDƏNƏMMMƏƏƏƏ.</h1>
+  <p>SƏNİ Çoxxx sevirəmm</p>
+
+  <!-- düymələr -->
+  <button class="loveButton">Bas bura (türkün məsəli)</button>
+
+
+  <p id"message"></p>
+
+  <script>
+    console.log('Script başladı — DOM yüklənib? document.readyState =', document.readyState);
+
+    // Əmin olmaq üçün DOM tam yüklənəndən sonra işlədək
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+
+    function init() {
+      console.log('init() çağırıldı — DOM tam yükləndi');
+      const buttons = document.querySelectorAll('.loveButton');
+      const message = document.getElementById('message');
+
+      console.log('Tapılan düymə sayı:', buttons.length);
+      if (buttons.length === 0) {
+        console.error('Heç bir .loveButton tapılmadı. HTML-də düymələrdə class="loveButton" varmı?');
+        return;
+      }
+
+      buttons.forEach((button, index) => {
+        console.log('Event listener əlavə olunur düymə', index);
+        button.addEventListener('click', () => {
+          console.log('Düymə klik olundu (index=', index, ') — işləyir');
+          // bütün düymələri gizlət
+          buttons.forEach(b => b.style.display = 'none');
+
+          message.classList.add('fade-in');
+          message.textContent = "Bir az döz dana, yüklənir... 💾";
+
+          // loading dots
+          let dots = 0;
+          const loading = setInterval(() => {
+            dots = (dots + 1) % 4;
+            message.textContent = "Bir az döz dana, yüklənir" + ".".repeat(dots) + " 💾";
+          }, 500);
+
+          setTimeout(() => {
+            clearInterval(loading);
+            message.textContent = "Üzr isdirəmmm Birdənəm 🙃";
+            createHearts();
+            console.log('Yükləmə bitdi — mesaj göstərildi, ürəklər yaradıldı');
+          }, 3000);
+        });
+      });
+    }
+
+    function createHearts() {
+      for (let i = 0; i < 15; i++) {
+        const heart = document.createElement('div');
+        heart.classList.add('heart');
+        heart.textContent = '🤗';
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.top = (60 + Math.random() * 40) + 'vh';
+        heart.style.animationDuration = (3 + Math.random() * 2) + 's';
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 5000);
+      }
+    }
+  </script>
+</body>
+</html>
+
+
